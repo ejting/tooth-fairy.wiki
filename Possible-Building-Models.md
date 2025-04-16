@@ -101,3 +101,7 @@ https://sketchfab.com/3d-models/the-room-b7e2af229435406782cd0103a22e53ce
 
 Basement model 2:
 https://sketchfab.com/3d-models/scary-basement-interior-photoscan-5887de4f1cf54adeb46b2eab5b92c4a7
+
+Massive pliers: https://sketchfab.com/3d-models/gap-tool-pliers-8fb78c44545a4391b5c0da6865a93249
+
+Rigged pliers: https://sketchfab.com/3d-models/rigged-realistic-pliers-b0782c4461504b3b80ab58d722b62b23
