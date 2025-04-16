@@ -1,0 +1,1 @@
+Sweet Home 3D - https://www.sweethome3d.com/license.jsp
