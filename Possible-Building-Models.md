@@ -99,3 +99,5 @@ https://sketchfab.com/3d-models/basement-6a93c0b301014f22bd1eec9a3521e5c2
 The room for extraction:
 https://sketchfab.com/3d-models/the-room-b7e2af229435406782cd0103a22e53ce
 
+Basement model 2:
+https://sketchfab.com/3d-models/scary-basement-interior-photoscan-5887de4f1cf54adeb46b2eab5b92c4a7
