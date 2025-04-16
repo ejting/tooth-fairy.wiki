@@ -93,6 +93,7 @@ File types: Lightwave 1.0, blender, OBJ, DirectX, FBX
 For TurboSquid: https://blog.turbosquid.com/turbosquid-3d-model-license/
  - https://blog.turbosquid.com/turbosquid-3d-model-license/#Creations-of-Computer-Games
 
-
+Basement model (will need some modifications):
+https://sketchfab.com/3d-models/basement-6a93c0b301014f22bd1eec9a3521e5c2
 
 
