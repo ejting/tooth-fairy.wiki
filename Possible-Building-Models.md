@@ -96,4 +96,6 @@ For TurboSquid: https://blog.turbosquid.com/turbosquid-3d-model-license/
 Basement model (will need some modifications):
 https://sketchfab.com/3d-models/basement-6a93c0b301014f22bd1eec9a3521e5c2
 
+The room for extraction:
+https://sketchfab.com/3d-models/the-room-b7e2af229435406782cd0103a22e53ce
 
