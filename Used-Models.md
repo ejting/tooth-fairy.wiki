@@ -26,3 +26,5 @@ Grass Texture: https://www.manytextures.com/texture/1/green-grass/
 Car: https://sketchfab.com/3d-models/car-2f00a5cb6263445cbee828fabd7e0632#download
 
 Receptionist: https://sketchfab.com/3d-models/nurse-surgical-rigged-0abc982946cf445fa6c0b68a20e1514f
+
+Roofing: https://sketchfab.com/3d-models/modular-roof-shingles-e3ac8836d9ba4929bb8fe9399902dbf0
