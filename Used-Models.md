@@ -28,3 +28,5 @@ Car: https://sketchfab.com/3d-models/car-2f00a5cb6263445cbee828fabd7e0632#downlo
 Receptionist: https://sketchfab.com/3d-models/nurse-surgical-rigged-0abc982946cf445fa6c0b68a20e1514f
 
 Roofing: https://sketchfab.com/3d-models/modular-roof-shingles-e3ac8836d9ba4929bb8fe9399902dbf0
+
+Daughter: https://sketchfab.com/3d-models/little-girl-rigged-3d-model-2b5c9b749a714dd6b0d04c7de83c254e#download
